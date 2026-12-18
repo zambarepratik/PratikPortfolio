@@ -8,7 +8,7 @@ import {
 } from "react-icons/fa";
 
 // 1. Image Imports (Path verify kar lein)
-import hackonImg from "../../assets/images/certificates/PratikheckCert.jpg"
+import hackonImg from "../../assets/images/certificates/PratikHeckCert.jpg";
 import mernImg from "../../assets/images/certificates/mern_cert.jpeg";
 import javaImg from "../../assets/images/certificates/java_coding_seekho.jpeg";
 import pythonCert from "../../assets/images/certificates/CoreAdvPythonCert.jpeg";
