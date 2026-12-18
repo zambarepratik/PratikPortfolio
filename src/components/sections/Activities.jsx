@@ -51,14 +51,14 @@ const photoList = [
   {
     id: 6,
     url: kdkceTeam,
-    title: "CSE Department Core Team",
+    title: "Project Team",
     category: "Campus Life",
     description: "With faculty coordinators and student committee members at K.D.K. College of Engineering.",
   },
   {
     id: 7,
     url: polytechnicBatch,
-    title: "Computer Engineering Batch",
+    title: "Computer Engineering Batch (Polytechnic",
     category: "Alumni",
     description: "Department of Computer Engineering (Polytechnic) batch with HOD and faculty at KCES's COEM, Jalgaon.",
   },
