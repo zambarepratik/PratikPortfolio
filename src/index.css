@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling and light background rendering */
+html {
+  scroll-behavior: smooth;
+  background-color: #020617; /* Solid slate-950 background */
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  /* Complex backdrop/blur Filters aur Heavy Gradients avoid karein */
+  background-color: #020617; 
+  overflow-x: hidden;
+}
+
+/* GPU acceleration enable karein elements ke liye */
+* {
+  -webkit-font-smoothing: antialiased;
+}
