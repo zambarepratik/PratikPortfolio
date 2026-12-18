@@ -5,7 +5,6 @@ import { FaTimes, FaExpand, FaTrophy } from "react-icons/fa";
 // 1. Apne folder me rename ki gayi images ko import karein
 import itNetworkzDrive from "../../assets/images/activities/it_networkz_drive.jpeg";
 import hackonFrame from "../../assets/images/activities/hackon_frame.jpg";
-import hackonTeam from "../../assets/images/activities/hackon_team.jpg";
 import sacOutreach from "../../assets/images/activities/sac_outreach.jpeg";
 import posterDemo from "../../assets/images/activities/poster_demo.jpeg";
 import aptitudeTraining from "../../assets/images/activities/aptitude_training.jpg";
@@ -30,41 +29,34 @@ const photoList = [
   },
   {
     id: 3,
-    url: hackonTeam,
-    title: "Hackathon Squad at GCOEN",
-    category: "Teamwork",
-    description: "Collaborated with teammates during the 24-hour coding sprint and project evaluation.",
-  },
-  {
-    id: 4,
     url: sacOutreach,
     title: "SAC & CSE Community Outreach",
     category: "Leadership",
     description: "Organized an educational outreach drive at Z.P. Upper Primary School, Hewti with Student Activity Center (SAC), KDKCE.",
   },
   {
-    id: 5,
+    id: 4,
     url: posterDemo,
     title: "Engineers Day Poster Presentation",
     category: "Technical",
     description: "Presenting technical concepts and cyber security awareness models to faculty evaluators at KCES's COEM, Jalgaon.",
   },
   {
-    id: 6,
+    id: 5,
     url: aptitudeTraining,
     title: "Industry Readiness & Training",
     category: "Training",
     description: "Interactive technical and aptitude session at K.D.K. College of Engineering, Nagpur.",
   },
   {
-    id: 7,
+    id: 6,
     url: kdkceTeam,
     title: "CSE Department Core Team",
     category: "Campus Life",
     description: "With faculty coordinators and student committee members at K.D.K. College of Engineering.",
   },
   {
-    id: 8,
+    id: 7,
     url: polytechnicBatch,
     title: "Computer Engineering Batch",
     category: "Alumni",
