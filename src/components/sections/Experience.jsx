@@ -3,14 +3,26 @@ import { FaBuilding, FaCheckCircle } from "react-icons/fa";
 
 const experiences = [
   {
-    year: "Feb 2026 - Present",
-    title: "Software Development Intern",
-    company: "IT-NetworkZ Infosystems Pvt. Ltd.",
+    year: "Dec 2026 - Present",
+    title: "Full Stack Developer Intern",
+    company: "Amplemind Technology Pvt. Ltd.",
     location: "Nagpur (On-Site)",
     isCurrent: true,
     points: [
-      "Working on-site on backend logic, script automation & REST APIs.",
-      "Handling database structures, SQL execution, and system workflows."
+      "Working on-site as a Full Stack Developer Intern building and maintaining web applications.",
+      "Developing responsive frontend interfaces, backend APIs, and database integrations."
+    ],
+    skills: ["React.js", "Node.js", "Express.js", "PostgreSQL", "REST APIs"]
+  },
+  {
+    year: "Jan 2026 - Nov 2026",
+    title: "Software Development Intern",
+    company: "IT-NetworkZ Infosystems Pvt. Ltd.",
+    location: "Nagpur (On-Site)",
+    isCurrent: false,
+    points: [
+      "Worked on-site on backend logic, script automation & REST APIs.",
+      "Handled database structures, SQL execution, and system workflows."
     ],
     skills: ["Python", "Backend Logic", "SQL", "REST APIs"]
   },

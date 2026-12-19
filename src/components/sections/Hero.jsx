@@ -1,7 +1,6 @@
 import {
   FaGithub,
   FaLinkedin,
-  FaDownload,
   FaArrowRight,
   FaGraduationCap,
   FaEnvelope,
@@ -11,7 +10,6 @@ import profileImage from "../../assets/images/profilephoto.png";
 const socialLinks = {
   github: "https://github.com/zambarepratik",
   linkedin: "https://www.linkedin.com/in/pratik-zambare",
-  resume: "/resume/Pratik_Zambare_Resume.pdf",
   email: "mailto:zambarepratik@gmail.com",
 };
 
@@ -82,21 +80,21 @@ export default function Hero() {
               <li className="flex items-start gap-3">
                 <span className="h-2.5 w-2.5 rounded-full bg-indigo-400 mt-2 shrink-0" />
                 <span>
-                  <strong className="text-white">Prior Internships:</strong> Project Trainee Intern at ITNetworkZ Infrastructure (React, C#, .NET, SQL) &amp; 6-Month Web Dev Intern at Labmentix Pvt. Ltd. (built 2 full-stack apps &amp; 8 REST APIs).
+                  <strong className="text-white">Prior Internships:</strong> Project Trainee Intern at ITNetworkZ Infrastructure (React, C#, .NET, SQL) &amp; Web Dev Intern at Labmentix Pvt. Ltd., building full-stack web apps with REST APIs.
                 </span>
               </li>
 
               <li className="flex items-start gap-3">
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 mt-2 shrink-0" />
                 <span>
-                  <strong className="text-white">AI &amp; Backend Project:</strong> Built AI Interview Agent using FastAPI, React.js, PostgreSQL (6 tables), and Gemini AI with 10+ REST endpoints.
+                  <strong className="text-white">AI &amp; Backend Project:</strong> Built AI Interview Agent with FastAPI, React.js, and Gemini AI, using separate PostgreSQL tables to store interviews, responses, and evaluation data.
                 </span>
               </li>
 
               <li className="flex items-start gap-3">
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-400 mt-2 shrink-0" />
                 <span>
-                  <strong className="text-white">Full-Stack &amp; Cloud:</strong> Developed Personal Transaction Manager (8 REST APIs, 5 PostgreSQL tables) deployed on Render Cloud with GitHub CI/CD.
+                  <strong className="text-white">Full-Stack &amp; Cloud:</strong> Developed Personal Transaction Manager with RESTful APIs and relational tables for structured data storage, deployed on Render Cloud with GitHub CI/CD.
                 </span>
               </li>
 
@@ -125,15 +123,6 @@ export default function Hero() {
                 >
                   <span>View Projects</span>
                   <FaArrowRight className="text-xs" />
-                </a>
-
-                <a
-                  href={socialLinks.resume}
-                  download
-                  className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-sm sm:text-base transition-all"
-                >
-                  <FaDownload className="text-xs text-cyan-400" />
-                  <span>Download Resume</span>
                 </a>
               </div>
 

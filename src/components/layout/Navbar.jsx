@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaDownload, FaBars, FaTimes } from "react-icons/fa";
+import { FaBars, FaTimes } from "react-icons/fa";
 
 const navLinks = [
   { name: "Home", href: "#home" },
@@ -7,10 +7,8 @@ const navLinks = [
   { name: "Experience", href: "#experience" },
   { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
-  { name: "Certificates", href: "#certificates"}
+  { name: "Certificates", href: "#certificates" }
 ];
-
-const resumeUrl = "/resume/Pratik_Zambare_Resume.pdf";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,16 +38,6 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Resume Button */}
-        <a
-          href={resumeUrl}
-          download
-          className="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-colors duration-150"
-        >
-          <FaDownload className="text-xs" />
-          <span>Resume</span>
-        </a>
-
         {/* Mobile Toggle Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
@@ -73,14 +61,6 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <a
-            href={resumeUrl}
-            download
-            className="flex items-center justify-center gap-2 mt-2 px-4 py-2 rounded-lg bg-cyan-500 text-slate-950 font-semibold text-sm"
-          >
-            <FaDownload className="text-xs" />
-            <span>Resume</span>
-          </a>
         </div>
       )}
     </header>
